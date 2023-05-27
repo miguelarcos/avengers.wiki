@@ -1,6 +1,6 @@
-# Welcome to the avengers wiki!# 
+# Welcome to the Avengers wiki!# 
 
 Hola Mundo
 
 ### Para mayor información
-Escriba aquí
+[Escríbame aquí](Contact)
